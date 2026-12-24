@@ -7,16 +7,16 @@ use Illuminate\Support\Facades\Schema;
 return new class extends Migration {
     public function up(): void
     {
-//        Schema::create('users', function (Blueprint $table) {
-//            $table->id();
-//            $table->string('name', 120);
-//            $table->string('email', 190)->unique();
-//            $table->string('password');
-//            $table->string('role', 20)->index();
-//            $table->boolean('active')->default(true);
-//            $table->rememberToken();
-//            $table->timestamps();
-//        });
+        Schema::create('users', function (Blueprint $table) {
+            $table->id();
+            $table->string('name', 120);
+            $table->string('email', 190)->unique();
+            $table->string('password');
+            $table->string('role', 20)->index();
+            $table->boolean('active')->default(true);
+            $table->rememberToken();
+            $table->timestamps();
+        });
         Schema::create('audit_entries', function (Blueprint $table) {
             $table->id();
             $table->foreignId('actor_id')->nullable()->constrained('users')->restrictOnDelete();

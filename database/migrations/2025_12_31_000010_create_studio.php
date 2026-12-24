@@ -6,14 +6,14 @@ use Illuminate\Support\Facades\Schema;
 return new class extends Migration {
     public function up(): void
     {
-//        Schema::create('sessions',function(Blueprint $t){
-//            $t->string('id')->primary();
-//            $t->foreignId('user_id')->nullable()->index();
-//            $t->string('ip_address',45)->nullable();
-//            $t->text('user_agent')->nullable();
-//            $t->longText('payload');
-//            $t->integer('last_activity')->index();
-//        });
+        Schema::create('sessions',function(Blueprint $t){
+            $t->string('id')->primary();
+            $t->foreignId('user_id')->nullable()->index();
+            $t->string('ip_address',45)->nullable();
+            $t->text('user_agent')->nullable();
+            $t->longText('payload');
+            $t->integer('last_activity')->index();
+        });
         foreach(['cache'=>'value','cache_locks'=>'owner'] as $name=>$col)
             Schema::create($name,function(Blueprint $t)use($col){
                 $t->string('key')->primary(); $t->mediumText($col); $t->integer('expiration')->index();
