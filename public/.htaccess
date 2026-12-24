@@ -1,0 +1,12 @@
+Require all granted
+Options -MultiViews -Indexes
+<IfModule mod_rewrite.c>
+ RewriteEngine On
+ RewriteRule (^|/)\. - [F,L]
+ RewriteCond %{REQUEST_FILENAME} !-d
+ RewriteCond %{REQUEST_FILENAME} !-f
+ RewriteRule ^ index.php [L]
+</IfModule>
+<FilesMatch "^\.|\.(?:log|sql|ini|bak|env|lock|phar)$">
+ Require all denied
+</FilesMatch>

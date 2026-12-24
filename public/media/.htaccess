@@ -1,0 +1,4 @@
+Options -Indexes -ExecCGI
+<FilesMatch "^(?![0-9a-f-]{36}\.webp$)">
+ Require all denied
+</FilesMatch>

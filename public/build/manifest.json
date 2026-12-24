@@ -1,0 +1,26 @@
+{
+  "resources/css/studio.css": {
+    "file": "assets/studio-BE46YFJw.css",
+    "name": "studio",
+    "names": [
+      "studio.css"
+    ],
+    "src": "resources/css/studio.css",
+    "isEntry": true
+  },
+  "resources/js/sculpture.js": {
+    "file": "assets/sculpture-B0JeIuNC.js",
+    "name": "sculpture",
+    "src": "resources/js/sculpture.js",
+    "isDynamicEntry": true
+  },
+  "resources/js/studio.js": {
+    "file": "assets/studio-CzsTBpY8.js",
+    "name": "studio",
+    "src": "resources/js/studio.js",
+    "isEntry": true,
+    "dynamicImports": [
+      "resources/js/sculpture.js"
+    ]
+  }
+}
